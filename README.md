@@ -22,6 +22,7 @@ I have 4+ years of experience building and running production data platforms. I 
 ## Tech stack
 
 **Core:** Python, SQL, PySpark, Databricks, Delta Lake, Unity Catalog, Apache Airflow
+
 **Cloud and data:** Azure, Snowflake, Cosmos DB, Event Hubs, Terraform, Azure DevOps
 
 ## Experience
